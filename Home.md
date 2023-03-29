@@ -61,12 +61,19 @@ Assemble genomes of becterioplankton using metagenomics and asses the metabolic 
     ├── 08_annotation
     │   ├── prokka_software  
     │       └── prokka_software_file  
+    │   ├── prokka_output
+    │       └── prokka_gff_file
+    │       └── prokka_gbk_file
     ├── 09_phylogenetic_placement
     │   ├── phylophlan_software  
     │       └── phylophlan_software_file  
+    │   ├── phylophlan_output
+    │       └── phylophlan_output_file
     ├── 10_expression_analysis
     │   ├── htseq_software  
     │       └── htseq_software_file  
+    │   ├── htseq_output
+    │       └── htseq_output_file.txt
 ├── code
     ├── 01_reads_quality_control.sh   
     ├── 02_RNA_trimming.sh
