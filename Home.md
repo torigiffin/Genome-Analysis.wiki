@@ -5,13 +5,13 @@ Assemble genomes of becterioplankton using metagenomics and asses the metabolic 
 
 | Analysis | Program | Output | Expected Run Time | Expected Deadline
 | ---         |     ---      |          --- |     ---      | ---      |
-| Reads Quality Control   | FastQC    | .txt |   ~15 min    | April 7th    |
+| Reads Quality Control | FastQC    | .html |   ~15 min    | April 7th    |
 | RNA Trimming   | Trimmomatic   | fastq |   ~30 min    | April 7th    |
 | DNA Assembly   | Megahit  | <ul><li>./megahit_out with output directory</li><li>.contigs.fa with contigs</li></ul>  | ~6 h     | April 7th   |
 | Assembly Evaluation   | QUAST  | <ul><li>.txt</li><li>.pdf</li></ul>  | ~ 45 min    | April 14th   |
 | Alignment  | BWA    | .sam | ~ 4-6 h    | April 14th    |
 | Binning | Metabat  |  .fasta for each bin | <30 min    | April 21st    |
-| Binning Evaluation  | CheckM |  -- | ~2 h    | April 21st   |
+| Binning Evaluation  | CheckM |  output report | ~2 h    | April 21st   |
 | Annotation   | Prokka  | <ul><li>GFF file with annotations</li><li>GenBank file with sequences</li></ul> | ~ 1 h   | April 21st    |
 | Phylogenetic Placement   | PhyloPhlan |  <ul><li>top SGBs</li><li>closest SGB, GGB, FGB</li><li>reference genomes, and "all vs. all" matrix of all pairwise Mash distances</li></ul>  | ~6 h  | April 28th    |
 | Expression Analysis   | HTseq  |  .txt with read count table   | ~6 h    | April 28th   |
@@ -19,14 +19,14 @@ Assemble genomes of becterioplankton using metagenomics and asses the metabolic 
 
 **Data Management System**
 <pre>
-├── analyses
+├── genome_analyses
     ├── 01_reads_quality_control  
     │   ├── FastQC_software  
     │       └── fastQC_software_file  
-    │   ├── FastQC_raw 
-    │       └── fastqc_report.txt  
-    │   ├── FastQC_trim
-    │       └── fastqc_report.txt  
+    │   ├── FastQC_pre_trimming
+    │       └── fastqc_report.html 
+    │   ├── FastQC_post_trimming
+    │       └── fastqc_report.html 
     ├── 02_RNA_trimming
     │   ├── trimmomatic_software  
     │       └── trimmomatic_software_file  
