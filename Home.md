@@ -3,9 +3,9 @@
 **Aim:**
 Assemble genomes of becterioplankton using metagenomics and asses the metabolic activity of the data collected in *Metabolic roles of uncultivated bacterioplankton lineages in the Northern Gulf of Mexico “dead zone”* by Thrash et al. 
 
-| Analysis | Program | Output | Expected Run Time | Expected Deadline
-| ---         |     ---      |          --- |     ---      | ---      |
-| Reads Quality Control | FastQC    | .html |   ~15 min    | April 7th    |
+| Analysis | Program | Output | Expected Run Time | Expected Deadline | Completed
+| ---         |     ---      |          --- |     ---      | ---      | ---      |
+| Reads Quality Control | FastQC    | .html |   ~15 min    | April 7th    | Yes    |
 | RNA Trimming   | Trimmomatic   | fastq |   ~30 min    | April 7th    |
 | DNA Assembly   | Megahit  | <ul><li>./megahit_out with output directory</li><li>.contigs.fa with contigs</li></ul>  | ~6 h     | April 7th   |
 | Assembly Evaluation   | QUAST  | <ul><li>.txt</li><li>.pdf</li></ul>  | ~ 45 min    | April 14th   |
