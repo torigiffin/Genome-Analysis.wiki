@@ -21,8 +21,9 @@ Assemble genomes of becterioplankton using metagenomics and asses the metabolic 
 <pre>
 ├── genome_analyses
     ├── 01_reads_quality_control  
-    │   ├── FastQC_software  
-    │       └── fastQC_software_file  
+    │   ├── fastqc_scripts_slurms 
+    │       └── fastqc_DNA_script
+    │       └── fastqc_RNA_script
     │   ├── fastqc_DNA_results
     │       └── SRR4342129_1.paired.trimmed_fastqc.html
     │       └── SRR4342129_1.paired.trimmed_fastqc.zip
