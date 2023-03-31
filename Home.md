@@ -6,7 +6,7 @@ Assemble genomes of becterioplankton using metagenomics and asses the metabolic 
 | Analysis | Program | Output | Expected Run Time | Expected Deadline | Completed
 | ---         |     ---      |          --- |     ---      | ---      | ---      |
 | Reads Quality Control | FastQC    | .html |   ~15 min    | April 7th    | Yes    |
-| RNA Trimming   | Trimmomatic   | fastq |   ~30 min    | April 7th    |
+| RNA Trimming   | Trimmomatic   | fastq |   ~30 min    | April 7th    | Yes    |
 | DNA Assembly   | Megahit  | <ul><li>./megahit_out with output directory</li><li>.contigs.fa with contigs</li></ul>  | ~6 h     | April 7th   |
 | Assembly Evaluation   | QUAST  | <ul><li>.txt</li><li>.pdf</li></ul>  | ~ 45 min    | April 14th   |
 | Alignment  | BWA    | .sam | ~ 4-6 h    | April 14th    |
@@ -32,8 +32,8 @@ Assemble genomes of becterioplankton using metagenomics and asses the metabolic 
     ├── 02_RNA_trimming
     │   ├── trimmomatic_software  
     │       └── trimmomatic_software_file  
-    │   ├── trimmomatic_output
-    │       └── trimmomatic_output.fastq 
+    │   ├── trimmed_RNA
+    │       └── 
     ├── 03_DNA_assembly
     │   ├── megahit_software  
     │       └── megahit_software_file 
