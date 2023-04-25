@@ -8,7 +8,7 @@ Assemble genomes of becterioplankton using metagenomics and asses the metabolic 
 | Reads Quality Control | FastQC    | .html |   ~15 min    | April 7th    | Yes    |
 | RNA Trimming   | Trimmomatic   | fastq |   ~30 min    | April 7th    | Yes    |
 | DNA Assembly   | Megahit  | <ul><li>./megahit_out with output directory</li><li>.contigs.fa with contigs</li></ul>  | ~6 h     | April 7th   | Yes |
-| Assembly Evaluation   | QUAST  | <ul><li>.txt</li><li>.pdf</li></ul>  | ~ 45 min    | April 14th   |
+| Assembly Evaluation   | QUAST  | <ul><li>.txt</li><li>.pdf</li></ul>  | ~ 45 min    | April 14th   | Yes |
 | Alignment  | BWA    | .sam | ~ 4-6 h    | April 14th    |
 | Binning | Metabat  |  .fasta for each bin | <30 min    | April 21st    |
 | Binning Evaluation  | CheckM |  output report | ~2 h    | April 21st   |
