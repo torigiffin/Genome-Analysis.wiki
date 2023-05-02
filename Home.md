@@ -10,7 +10,7 @@ Assemble genomes of becterioplankton using metagenomics and asses the metabolic 
 | DNA Assembly   | Megahit  | <ul><li>./megahit_out with output directory</li><li>.contigs.fa with contigs</li></ul>  | ~6 h     | April 7th   | Yes |
 | Assembly Evaluation   | QUAST  | <ul><li>.txt</li><li>.pdf</li></ul>  | ~ 45 min    | April 14th   | Yes |
 | DNA Alignment  | BWA    | .sam | ~ 4-6 h    | April 21st    | Yes |
-| Binning | Metabat  |  .fasta for each bin | <30 min    | April 21st    |
+| Binning | Metabat  |  .fasta for each bin | <30 min    | April 21st    | Yes |
 | Binning Evaluation  | CheckM |  output report | ~2 h    | April 21st   |
 | RNA Alignment  | BWA    | .sam | ~ 4-6 h    | April 21st    |
 | Annotation   | Prokka  | <ul><li>GFF file with annotations</li><li>GenBank file with sequences</li></ul> | ~ 1 h   | April 28th    |
