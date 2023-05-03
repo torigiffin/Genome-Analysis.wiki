@@ -31,6 +31,17 @@ GATTTGGGGTTCAAAGCAGTATCGATCAAATAGTAAATCCATTTGTTCAACTCACAGTTT
 
 Program: Trimmomatic
 * How many reads have been discarded after trimming?
+     * Untrimmed SRR4342137: 1,304,686
+     * Trimmed Paired SRR4342137: 879,453
+           * Discarded: 425,233
+     * Untrimmed SRR4342139: 1,213,040
+     * Trimmed Paired SRR4342139: 724,229
+           * Discarded: 488,811
 * How can this affect your future analyses and results?
+     * The quality of future analyses will improve as there will be less interferences from bad sequencing or adapters
 * How is the quality of your data after trimming?
+     * The quality of the RNA is much better after trimming
 * What do the LEADING, TRAILING and SLIDINGWINDOW options do?
+     * LEADING: Cuts off bases off the start of a read, if they are below a set threshold quality
+     * TRAILING: Cuts bases off the end of a read, if they are below a set threshold quality
+     * SLIDINGWINDOW: Performs a sliding window approach; starts scanning at the 5' end of the sequence and clips the read once the average quality within the window falls below a set threshold
