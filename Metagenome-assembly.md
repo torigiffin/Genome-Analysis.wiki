@@ -7,6 +7,7 @@ DNA from the two sample sites were co-assembled into one contig.
 Program: Megahit 
 
 * What information can you get from the plots and reports given by the assembler (if you get any)?
+     * Y
 * What intermediate steps generate informative output about the assembly?
 * How many contigs do you expect? How many do you obtain?
 * What is the difference between a ‘contig’ and a ‘unitig’?
@@ -18,6 +19,8 @@ Program: Megahit
 Program: QUAST
 
 * What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)
+     * N50: the contig length such that using equal or longer contigs sum up to 50% of the bases in the assembly
+     * N90: 
 * How does your assembly compare with the reference assembly? What can have caused the differences?
 * Why do you think your assembly is better/worse than the public one?
 * When running metaQuast for a metagenome, it may happen that very few contigs map back to the reference genomes.
