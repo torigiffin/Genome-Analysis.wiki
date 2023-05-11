@@ -23,6 +23,7 @@ Program: QUAST
      * N90: 
 * How does your assembly compare with the reference assembly? What can have caused the differences?
 * Why do you think your assembly is better/worse than the public one?
-* When running metaQuast for a metagenome, it may happen that very few contigs map back to the reference genomes.
-* Is this expected?
+* When running metaQuast for a metagenome, it may happen that very few contigs map back to the reference genomes. Is this expected?
+     * Metagenomes are created from many genomes collected in a single environment sample. It is not entirely surprising if few contigs map back to the reference genome because it could be your metagenome has different individual genomes than the reference genome. In this case only the contigs in both the reference and your metagenome would map. 
 * Does that mean your assembly is bad? Why?
+     * This does not necessarily mean your assembly is bad because your metagenome could actually be different than the reference rather than there being an assembly or sequencing error. 
