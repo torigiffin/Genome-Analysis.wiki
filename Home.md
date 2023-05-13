@@ -14,7 +14,7 @@ Assemble genomes of becterioplankton using metagenomics and asses the metabolic 
 | Binning Evaluation  | CheckM |  output report | ~2 h    | April 21st   | Yes |
 | RNA Alignment  | BWA    | .sam | ~ 4-6 h    | April 21st    | Yes |
 | Annotation   | Prokka  | <ul><li>GFF file with annotations</li><li>GenBank file with sequences</li></ul> | ~ 1 h   | April 28th    |  Yes |
-| Phylogenetic Placement   | PhyloPhlan |  <ul><li>top SGBs</li><li>closest SGB, GGB, FGB</li><li>reference genomes, and "all vs. all" matrix of all pairwise Mash distances</li></ul>  | ~6 h  | April 28th    |
+| Phylogenetic Placement   | PhyloPhlan |  <ul><li>top SGBs</li><li>closest SGB, GGB, FGB</li><li>reference genomes, and "all vs. all" matrix of all pairwise Mash distances</li></ul>  | ~6 h  | April 28th    | Yes |
 | Expression Analysis   | HTseq  |  .txt with read count table   | ~6 h    | April 28th   | Yes |
 | Extra Analysis: Abundance of Organisms | BWA | .sam | ~ 4-6 h | May 12th |
 
@@ -23,73 +23,73 @@ Assemble genomes of becterioplankton using metagenomics and asses the metabolic 
 <pre>
 ├── genome_analyses
     ├── 01_reads_quality_control  
-    │   ├── fastqc_scripts_slurms 
-    │       └── fastqc_DNA_script
-    │       └── fastqc_RNA_script
+    │       └── fastqc_trimmed_RNA_script 
+    │       └── slurm-7528571.out 
     │   ├── fastqc_DNA_results
-    │       └── SRR4342129_1.paired.trimmed_fastqc.html
-    │       └── SRR4342129_1.paired.trimmed_fastqc.zip
+    │   ├── fastqc_RNA_post_trim_results
     │   ├── fastqc_RNA_pre_trim_results
-    │       └── fastqc_report.html 
     ├── 02_RNA_trimming
-    │   ├── trimmomatic_software  
-    │       └── trimmomatic_software_file  
+    │       └── adapter_sequences
+    │       └── slurm-7528563.out
+    │       └── trimmomatic_script
     │   ├── trimmed_RNA
-    │       └── 
     ├── 03_DNA_assembly
-    │   ├── megahit_software  
-    │       └── megahit_software_file 
-    │   ├── megahit_output
-    │       └── directory./megahit_out 
-    │       └── contigs.contigs.fa
-    ├── 04_assembly_evaluation
-    │   ├── quast_software  
-    │       └── quast_software_file  
-    │   ├── quast_output
-    │       └── quast_output_file.txt
-    │       └── quast_output_file.pdf
+    │       └── megahit_script
+    │       └── slurm-7723214.out
+    │   ├── DNA_assembly_results
+    ├── 04_assembly_evaluation 
+    │       └── quast_script
+    │       └── slurm-7731177.out
+    │   ├── quast_results 
     ├── 05_alignment
-    │   ├── bwa_software  
-    │       └── bwa_software_file  
-    │   ├── bwa_output
-    │       └── bwa_output_file.sam
+    │       └── bwa_results_SRR4342129.bam
+    │       └── bwa_results_SRR4342133.bam
+    │       └── bwa_script
+    │       └── slurm-7795240.out
     ├── 06_binning
-    │   ├── metabat_software  
-    │       └── metabat_software_file 
-    │   ├── metabat_output
-    │       └── metabat_bin1.fasta 
-    │       └── metabat_bin2.fasta 
+    │       └── change_bin_names_script
+    │       └── depth.txt
+    │       └── metabat_script
+    │       └── slurm-7797909.out
+    │       └── slurm-7799427.out
+    │   ├── bins
     ├── 07_binning_evaluation
-    │   ├── checkM_software  
-    │       └── checkM_software_file  
-    ├── 08_annotation
-    │   ├── prokka_software  
-    │       └── prokka_software_file  
-    │   ├── prokka_output
-    │       └── prokka_gff_file
-    │       └── prokka_gbk_file
-    ├── 09_phylogenetic_placement
-    │   ├── phylophlan_software  
-    │       └── phylophlan_software_file  
-    │   ├── phylophlan_output
-    │       └── phylophlan_output_file
-    ├── 10_expression_analysis
-    │   ├── htseq_software  
-    │       └── htseq_software_file  
-    │   ├── htseq_output
-    │       └── htseq_output_file.txt
-├── code
-    ├── 01_reads_quality_control.sh   
-    ├── 02_RNA_trimming.sh
-    ├── 03_DNA_assembly.sh
-    ├── 04_assembly_evaluation.sh
-    ├── 05_alignment.sh
-    ├── 06_binning.sh
-    ├── 07_binning_evaluation.sh
-    ├── 08_annotation.sh
-    ├── 09_phylogenetic_placement.sh
-    ├── 10_expression_analysis.sh
-├── data
+    │       └── checkm_qa
+    │       └── checkm_qa_script
+    │       └── checkm_script
+    │       └── slurm-7799916.out
+    │       └── slurm-7827270.out
+    │   ├── CheckM_data
+    │   ├── checkm_results
+    ├── 08_RNA_mapping
+    │       └── 1_SRR4342137_RNA_alignment.bam
+    │       └── ...
+    │       └── 49_SRR4342139_RNA_alignment.bam
+    │       └── bwa_script_for_loop 
+    │       └── bwa_script_for_loop_sample_2
+    │       └── slurm-7855951.out
+    │       └── slurm-7855966.out
+    ├── 09_annotation
+    │       └── prokka_script
+    │       └── rename_annotation
+    │       └── slurm-7852786.out
+    │   ├── 1_prokka_results 
+    │   ├── ...  
+    │   ├── 49_prokka_results  
+    │   ├── renamed_annotations  
+    ├── 10_phylo_placement
+    │       └── make_annotation_folder 
+    │       └── phylophlan_conda_script
+    │       └── slurm-7856958.out
+    │   ├── phylogeny_results  
+    ├── 11_expression_analysis
+    │       └── 1_SRR4342137_expression_results.txt
+    │       └── ...
+    │       └── 49_SRR4342139_expression_results.txt
+    │       └── htseq_script
+    │       └── slurm-7856869.out
+    ├── DNA_trimmed
+    ├── RNA_untrimmed
 </pre>
 
 
