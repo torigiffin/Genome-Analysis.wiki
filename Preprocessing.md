@@ -31,12 +31,16 @@ GATTTGGGGTTCAAAGCAGTATCGATCAAATAGTAAATCCATTTGTTCAACTCACAGTTT
                * If too much of the sequence has poor per tile sequence quality, resequencing should be done. However, in our analysis very few tiles were affected, and it should not cause problems in down stream sequencing. 
           * Per base sequence content
                * A warning is given if the difference between A and T, or G and C is greater than 10% in any position. If the difference is greater than 20% an error is given. This is often caused by fragmented random-hexamer primers which were used to prepare the library, resulting in a biased sequence composition at the start of the read. Errors and warnings can also be caused by biased composition libraries and overrepresented sequences. Also, sequences which have been heavily trimmed can remove short sequences which match the primer sequencing leaving only unmatching sequences. 
-               *  
+               *  The sequence which gave an error (pictured) below has great variation in the start of the sequence allowing us to conclude the error was caused by fragmented random-hexamer primers at the start of the read. 
+<img width="888" alt="Screen Shot 2023-05-15 at 9 54 20 AM" src="https://github.com/torigiffin/Genome-Analysis/assets/128710633/af2281a8-9239-4454-aab9-098deb5f8f18">
+
           * Overrepresented sequences 
+               * An error is indicated when any sequence represents more than 1% of the total sequences. 
+               * To conduct this analysis the program splits any sequence reads over 75bp into 50bp sequences. This is due to the fact that the entire sequence must be an exact match (minus 1 mismatch); however, it causes the program to detect more copies of sequences in longer reads. Also, the same sequence may naturally be present many times in the library, so a percentage of 1.39% does not seem likely to dramatically effect downstream processes. 
      * DNA 
           * Per sequence GC content
                * Warnings on the GC content graph usually indicate a library error. Sharp peaks often arise in cases of contamination while broader peaks could mean contamination with another species. 
-               * Our graphs all seem to have two smoother peaks. This indicates contamination with another species, but because we are working on a metagenomics project multiple species are expected to be included in the genome. 
+               * Our graphs all seem to have two smoother peaks. This indicates contamination with another species, but because we are working on a metagenomics project multiple species are expected to be included in the genome. In this case I wouldn't expect detrimental effects in downstream analyses. 
 
 **Trimming**
 
