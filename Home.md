@@ -9,14 +9,14 @@ Assemble genomes of becterioplankton using metagenomics and asses the metabolic 
 | RNA Trimming   | Trimmomatic   | fastq |   ~30 min    | April 7th    | Yes    |
 | DNA Assembly   | Megahit  | <ul><li>./megahit_out with output directory</li><li>.contigs.fa with contigs</li></ul>  | ~6 h     | April 7th   | Yes |
 | Assembly Evaluation   | QUAST  | <ul><li>.txt</li><li>.pdf</li></ul>  | ~ 45 min    | April 14th   | Yes |
-| DNA Alignment  | BWA    | .sam | ~ 4-6 h    | April 21st    | Yes |
+| DNA Alignment  | BWA    | .bam | ~ 4-6 h    | April 21st    | Yes |
 | Binning | Metabat  |  .fasta for each bin | <30 min    | April 21st    | Yes |
 | Binning Evaluation  | CheckM |  output report | ~2 h    | April 21st   | Yes |
 | RNA Alignment  | BWA    | .sam | ~ 4-6 h    | April 21st    | Yes |
 | Annotation   | Prokka  | <ul><li>GFF file with annotations</li><li>GenBank file with sequences</li></ul> | ~ 1 h   | April 28th    |  Yes |
 | Phylogenetic Placement   | PhyloPhlan |  <ul><li>top SGBs</li><li>closest SGB, GGB, FGB</li><li>reference genomes, and "all vs. all" matrix of all pairwise Mash distances</li></ul>  | ~6 h  | April 28th    | Yes |
 | Expression Analysis   | HTseq  |  .txt with read count table   | ~6 h    | April 28th   | Yes |
-| Extra Analysis: Abundance of Organisms | BWA | .sam | ~ 4-6 h | May 12th |
+| Extra Analysis: Abundance of Organisms | BWA, HTSeq | .bam | ~ 4-6 h | May 12th |
 
 
 **Data Management System**
