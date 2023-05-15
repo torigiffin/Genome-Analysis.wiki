@@ -31,9 +31,10 @@ GATTTGGGGTTCAAAGCAGTATCGATCAAATAGTAAATCCATTTGTTCAACTCACAGTTT
                * If too much of the sequence has poor per tile sequence quality, resequencing should be done. However, in our analysis very few tiles were affected, and it should not cause problems in down stream sequencing. 
           * Per base sequence content
                * A warning is given if the difference between A and T, or G and C is greater than 10% in any position. If the difference is greater than 20% an error is given. This is often caused by fragmented random-hexamer primers which were used to prepare the library, resulting in a biased sequence composition at the start of the read. Errors and warnings can also be caused by biased composition libraries and overrepresented sequences. Also, sequences which have been heavily trimmed can remove short sequences which match the primer sequencing leaving only unmatching sequences. 
-               * !!!!!!
+               *  
           * Per sequence GC content
                * Warnings on the GC content graph usually indicate a library error. Sharp peaks often arise in cases of contamination while broader peaks could mean contamination with another species. 
+               * This error only occurred on the unpaired sequences, so it will not effect downstream processing as I am not using them.
           * Overrepresented sequences 
      * DNA 
 
