@@ -4,6 +4,9 @@
 
 Program: Metabat
 * Metabat uses information about the contig coverage and tetranucleotide frequency to classify contigs into bins. What are they? Why are they suitable features to use?
+     * Contigs from the same genome are expected to have similar sequence coverage; however, sequencing techniques  Metabat then calculates the abundance distance which is defined as the non-shared area of two normal distributions. In addition, the more contigs involved, the more weight is put on abundance distance compared to tetranucleotide frequency when creating bins. 
+     * A tetranucleotide is a sequence of 4 nucleotides. There are 256 possible tetranucleotides (eg. AAAA, AAAC). Tetranucleotide frequency is scanning a sequence on both strands and counting how many times each tetranucleotide appears. Individual genomes have been found to have unique patterns of tetra-nucleotide frequency, so metabat uses a tetranucleotide frequency distance probability to compare each contig pair and discern if it is from the same organism or not. 
+     * The Abundance distance probability and the tetranucleotide distance probability are then used to calculate a pairwise distance matrix which is then used to form bins. 
 * Check how many contigs you have in your metagenome assembly. And look at how many contigs are in your bins.
 * Do the numbers add up? Is this expected? What does it mean?
 
