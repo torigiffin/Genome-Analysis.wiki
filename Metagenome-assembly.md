@@ -11,9 +11,12 @@ Program: Megahit
 * What intermediate steps generate informative output about the assembly?
 * How many contigs do you expect? How many do you obtain?
 * What is the difference between a ‘contig’ and a ‘unitig’?
+     * Contig: A contig is a continuous sequence assembled from several reads so that there is no gaps.
+     * Unitig: A unitig is a specific type of contig with high confidence. It is fully consistent with the data in reads, overlaps, and mate constraints. Contigs often contain many unitigs.
 * What is the difference between a ‘contig’ and a ‘scaffold’?
+     * A scaffold is an assembled portion of the genome consisting of contigs which are chained together. It is similar to a contig where it assembles smaller portions of sequences together, but a scaffold is on a larger scale than contigs. 
 * What are the k-mers? What k-mer(s) should you use? What are the problems and benefits of choosing a small kmer? And a big k-mer?
-
+     * K-mers 
 **DNA Assembly Evaluation**
 
 Program: QUAST
