@@ -13,9 +13,13 @@ Program: CheckM
 * How does CheckM estimate completeness of your genomes? And the contamination values? Do you think this reflects the actual completeness and contamination of your genomes?
      * CheckM estimates completeness of genomes and contamination by using collocated sets of genes within a phylogenetic lineage. All the genes are ubiquitous and single copy. CheckM then compares the genomes to the sets of genes, seeing if genes all genes are covered or if they are outside this set of genes. 
 * What is the difference between the estimates of “contamination” and “heterogeneity”?
-     * Contamination is 
+     * Contamination is the percentage of estimated contamination of each bin. It is determined by counting the presence of multi-copy marker genes and the expected collocalization of these genes. A result of more than 100% is possible, but this indicates the contamination is from several different species. 
+     * Heterogeneity is an index from 0 to 100 that indicates the proportion of the contamination that comes from one or more closely related organisms. This is determined from the number of multi-copy marker pairs which exceed a specified amino acid identity threshold. 
+     * These two statistics are used to determine where the contamination comes from. 
 * How precise are the taxonomic ID’s you initially got?
+     * Most of the taxonomic IDs are identified by kingdom Bacteria. However, several bins are identified by phylum, class, order, and family. One bin is identified by the species algicola.
 * Is it useful to have a rough ID of your assembled genome? Why?
+     * It is useful because you have an idea of the organisms that make up your metagenome. 
 
 CheckM Results
 ```
