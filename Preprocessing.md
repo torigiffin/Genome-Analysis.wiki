@@ -32,6 +32,7 @@ GATTTGGGGTTCAAAGCAGTATCGATCAAATAGTAAATCCATTTGTTCAACTCACAGTTT
           * Per base sequence content
                * A warning is given if the difference between A and T, or G and C is greater than 10% in any position. If the difference is greater than 20% an error is given. This is often caused by fragmented random-hexamer primers which were used to prepare the library, resulting in a biased sequence composition at the start of the read. Errors and warnings can also be caused by biased composition libraries and overrepresented sequences. Also, sequences which have been heavily trimmed can remove short sequences which match the primer sequencing leaving only unmatching sequences. 
                *  The sequence which gave an error (pictured below) has great variation in the start of the sequence allowing us to conclude the error was caused by fragmented random-hexamer primers at the start of the read. 
+
           * Overrepresented sequences 
                * An error is indicated when any sequence represents more than 1% of the total sequences. 
                * To conduct this analysis the program splits any sequence reads over 75bp into 50bp sequences. This is due to the fact that the entire sequence must be an exact match (minus 1 mismatch); however, it causes the program to detect more copies of sequences in longer reads. Also, the same sequence may naturally be present many times in the library, so a percentage of 1.39% does not seem likely to dramatically effect downstream processes. 
@@ -58,3 +59,5 @@ Program: Trimmomatic
      * LEADING: Cuts off bases off the start of a read, if they are below a set threshold quality
      * TRAILING: Cuts bases off the end of a read, if they are below a set threshold quality
      * SLIDINGWINDOW: Performs a sliding window approach; starts scanning at the 5' end of the sequence and clips the read once the average quality within the window falls below a set threshold
+
+<img width="888" alt="Screen Shot 2023-05-15 at 9 54 20 AM" src="https://github.com/torigiffin/Genome-Analysis/assets/128710633/285df23a-e0d3-4e97-a54e-dff9637f3459">
