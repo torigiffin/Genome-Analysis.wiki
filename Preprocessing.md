@@ -32,9 +32,10 @@ GATTTGGGGTTCAAAGCAGTATCGATCAAATAGTAAATCCATTTGTTCAACTCACAGTTT
           * Per base sequence content
                * A warning is given if the difference between A and T, or G and C is greater than 10% in any position. If the difference is greater than 20% an error is given. This is often caused by fragmented random-hexamer primers which were used to prepare the library, resulting in a biased sequence composition at the start of the read. Errors and warnings can also be caused by biased composition libraries and overrepresented sequences. Also, sequences which have been heavily trimmed can remove short sequences which match the primer sequencing leaving only unmatching sequences. 
                *  The sequence which gave an error (pictured below) has great variation in the start of the sequence allowing us to conclude the error was caused by fragmented random-hexamer primers at the start of the read. 
-```
+
 <img width="888" alt="Screen Shot 2023-05-15 at 9 54 20 AM" src="https://github.com/torigiffin/Genome-Analysis/assets/128710633/af2281a8-9239-4454-aab9-098deb5f8f18">
-```
+
+
 
           * Overrepresented sequences 
                * An error is indicated when any sequence represents more than 1% of the total sequences. 
