@@ -3,7 +3,7 @@
 Program: BWA
 
 * What percentage of your reads map back to your contigs? Why do you think that is?
-     * A very low percentage of reads mapped back to the bins, ~1% for each bin. I believe this is due to the nature of a metagenomics project 
+     * A very low percentage of reads mapped back to the bins, ~1% for each bin. I believe this is due to the nature of a metagenomics project where there are many different types of bacteria present. Any given RNA sequence is probably not from the genome/bin it is trying to map to, so the numbers are likely to be much lower than in a traditional single-genome project.
 * What potential issues can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?
      * There are several reasons why reads may not map properly. An incomplete or inaccurate reference genome can cause gaps or mismatches in the genome sequence, resulting in missed maps. Introns and non-coding regions can also cause mRNA to not properly map to genes. Both are naturally occurring in the genome but can sever genes into fragments, making mapping extremely difficult. This varies greatly in prokaryotic cells where there are no introns and nearly all of the genome contains genes, so non-coding regions are not a problem.
 * What percentage of reads map to genes?
@@ -12,6 +12,7 @@ Program: BWA
 relate to the type of sequencing data you are mapping?
      * 
 * What do you interpret from your read coverage differences across the genome?
+     * Some bins have much higher read coverage than others. You can interpret higher read coverage to mean that certain bins are more abundant than others. Also, the regions were genes are mapped could indicate that certain metabolic pathways are more apparent than in other bins. This analysis would have to include HTSeq and Prokka results to see which genes and their respective pathways are more apparent in each bin. You could also look to see if there is differential gene expression, where certain genes are highly or lowly expressed. However, there does not seem to be enough reads mapped to do differential expression analysis on this data. 
 * Do you see big differences between replicates?
 
 **Results**
