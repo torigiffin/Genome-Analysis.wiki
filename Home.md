@@ -3,6 +3,11 @@
 **Aim:**
 Assemble genomes of becterioplankton using metagenomics and asses the metabolic activity of the data collected in *Metabolic roles of uncultivated bacterioplankton lineages in the Northern Gulf of Mexico “dead zone”* by Thrash et al. 
 
+Workflow
+
+![HI](https://github.com/torigiffin/Genome-Analysis/assets/128710633/0305e4d2-a516-4717-b046-f812861fdf82)
+
+
 | Analysis | Program | Output | Expected Run Time | Expected Deadline | Completed
 | ---         |     ---      |          --- |     ---      | ---      | ---      |
 | Reads Quality Control | FastQC    | .html |   ~15 min    | April 7th    | Yes    |
