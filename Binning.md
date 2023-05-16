@@ -60,11 +60,9 @@ Program: Metabat
 |Bin 47 | 68|
 |Bin 48 | 337|
 |Bin 49 | 398|
-
-
-
-
+|Total | 9330 |
 * Do the numbers add up? Is this expected? What does it mean?
+     * The numbers do not add up
 
 **Binning Evaluation**
 
