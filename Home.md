@@ -16,7 +16,7 @@ Assemble genomes of becterioplankton using metagenomics and asses the metabolic 
 | Annotation   | Prokka  | <ul><li>GFF file with annotations</li><li>GenBank file with sequences</li></ul> | ~ 1 h   | April 28th    |  Yes |
 | Phylogenetic Placement   | PhyloPhlan |  <ul><li>top SGBs</li><li>closest SGB, GGB, FGB</li><li>reference genomes, and "all vs. all" matrix of all pairwise Mash distances</li></ul>  | ~6 h  | April 28th    | Yes |
 | Expression Analysis   | HTseq  |  .txt with read count table   | ~6 h    | April 28th   | Yes |
-| Extra Analysis: Abundance of Organisms | BWA, HTSeq | .bam | ~ 4-6 h | May 12th |
+| Extra Analysis: Abundance of Organisms | BWA | .bam | ~ 4-6 h | May 12th |
 
 
 **Data Management System**
