@@ -18,7 +18,6 @@ relate to the type of sequencing data you are mapping?
 
 
 SRR4342137
-
 Bin | Total reads | Reads mapped | % Mapped | Reads mapped to genes | Reads not mapped to genes | % Mapped to genes
 -- | -- | -- | -- | -- | -- | --
 Bin 1 | 1758906 | 1759 | 0.10 | 581 | 878538 | 0.03
