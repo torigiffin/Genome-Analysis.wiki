@@ -62,7 +62,7 @@ Program: Metabat
 |Bin 49 | 398|
 |Total | 9330 |
 * Do the numbers add up? Is this expected? What does it mean?
-     * The numbers do not add up
+     * The numbers do not add up. The number of contigs inside the bins is far smaller than the number of contigs in the metagenome assembly. This is due to several reasons. Extremely short contigs will not be assigned to bins. In my analysis anything less than 1,500bp was not binned. 31,783 contigs were longer than 1,500bp. This greatly reduces the number of contigs that can be used. Then, only ~1/3 of the long contigs were found to be similar/different enough to create bins. 
 
 **Binning Evaluation**
 
