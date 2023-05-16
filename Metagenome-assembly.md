@@ -1,6 +1,6 @@
 **Metagenome assembly**
 
-DNA from the two sample sites were co-assembled into one contig.
+DNA from the two sample sites were co-assembled into one contig using Megahit.
 
 **DNA Assembly**
 
@@ -27,8 +27,9 @@ Program: Megahit
 Program: QUAST
 
 * What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)
-     * N50: the contig length such that using equal or longer contigs sum up to 50% of the bases in the assembly
-     * N90: 
+     * N50: the contig length such that using equal and longer contigs sum up to 50% of the bases in the assembly. In other words, it is the length of the midpoint contig if you align the bases from longest to shortest. A higher N50 is better when evaluating a genome assembly because it indicates a less fragmented assembly. 
+     * N90: similar to N50, N90 is the length of the contig which when using equal and longer contigs sums up to 90% of the bases in the assembly. Again, a higher number is better when evaluating the assembly. The N90 is a more stringent measure of evaluating an assembly. 
+     * N50 might be best to summarize the quality of the assembly; however, using several methods of evaluation is best as you are able to get a better understanding of the quality of your assembly. The number of open reading frames (ORFs) can give you an idea of gene content and if the assembly is complete. Completeness is important to know if you have captured the whole genome. Total size is a good reference to see if your results align with the expected genome size and a longer longest contig usually indicates a better assembly. Evaluating an assembly is difficult so it is best to use many factors of evalation, but N50 is a nice summary if you can only give one. 
 * How does your assembly compare with the reference assembly? What can have caused the differences?
      * Less than 1% of my genome aligned to the reference assembly. Metagenomes are unique in that they contain sequences for many different organisms. My assembly probably contains different sequences than the reference genome because different organisms were sequenced. 
 * Why do you think your assembly is better/worse than the public one?
