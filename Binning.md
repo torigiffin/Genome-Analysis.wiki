@@ -8,7 +8,61 @@ Program: Metabat
      * Contigs from the same genome are expected to have similar sequence coverage; however, sequencing techniques can affect contig coverage. Thus, Metabat calculates the abundance distance which is defined as the non-shared area of two normal distributions with given coverage mean and variance. In addition, the more contigs involved, the more weight is put on abundance distance compared to tetranucleotide frequency when creating bins. 
      * The Abundance distance probability and the tetranucleotide distance probability are then used to calculate a pairwise distance matrix which is then used to form bins. 
 * Check how many contigs you have in your metagenome assembly. And look at how many contigs are in your bins.
-     *
+
+|Bin 1 | 68 |
+-- | --|
+|Bin 2 | 329|
+|Bin 3 | 111|
+|Bin 4 | 44|
+|Bin 5 | 107|
+|Bin 6 | 87|
+|Bin 7 | 262|
+|Bin 8 | 127|
+|Bin 9 | 292|
+|Bin 10 | 133|
+|Bin 11 | 242|
+|Bin 12 | 331|
+|Bin 13 | 282|
+|Bin 14 | 226|
+|Bin 15 | 263|
+|Bin 16 | 480|
+|Bin 17 | 153|
+|Bin 18 | 120|
+|Bin 19 | 312|
+|Bin 20 | 296|
+|Bin 21 | 85|
+|Bin 22 | 248|
+|Bin 23 | 41|
+|Bin 24 | 36|
+|Bin 25 | 197|
+|Bin 26 | 275|
+|Bin 27 | 178|
+|Bin 28 | 49|
+|Bin 29 | 291|
+|Bin 30 | 362|
+|Bin 31 | 278|
+|Bin 32 | 88|
+|Bin 33 | 106|
+|Bin 34 | 425|
+|Bin 35 | 202|
+|Bin 36 | 28|
+|Bin 37 | 180|
+|Bin 38 | 137|
+|Bin 39 | 58|
+|Bin 40 | 101|
+|Bin 41 | 91|
+|Bin 42 | 234|
+|Bin 43 | 52|
+|Bin 44 | 247|
+|Bin 45 | 170|
+|Bin 46 | 103|
+|Bin 47 | 68|
+|Bin 48 | 337|
+|Bin 49 | 398|
+
+
+
+
 * Do the numbers add up? Is this expected? What does it mean?
 
 **Binning Evaluation**
