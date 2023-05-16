@@ -7,7 +7,9 @@ DNA from the two sample sites were co-assembled into one contig using Megahit.
 Program: Megahit 
 
 * What information can you get from the plots and reports given by the assembler (if you get any)?
-     * 
+
+![Rplot](https://github.com/torigiffin/Genome-Analysis/assets/128710633/70c80f0c-ff77-432d-af60-0cd42d0205e1)
+
 * What intermediate steps generate informative output about the assembly?
      * You can view the intermediate contig files which show you information about which size k-mer is most effective for your analysis. 
 * How many contigs do you expect? How many do you obtain?
