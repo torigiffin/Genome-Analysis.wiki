@@ -12,9 +12,9 @@ relate to the type of sequencing data you are mapping?
 * Do you see big differences between replicates?
 
 **Results**
-SRR4342137
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
+
+SRR4342137
 Bin | Total reads | Reads mapped | % Mapped | Reads mapped to genes | Reads not mapped to genes | % Mapped to genes
 -- | -- | -- | -- | -- | -- | --
 Bin 1 | 1758906 | 1759 | 0.100 | 581 | 878538 | 0.03303
@@ -68,8 +68,6 @@ Bin 48 | 1758912 | 4682 | 0.266 | 1249 | 877004 | 0.07101
 Bin 49 | 1758909 | 16644 | 0.946 | 4097 | 870815 | 0.23293
 
 SRR4342139
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-
 Bin | Total reads | Reads mapped | % Mapped | Reads mapped to genes | Reads not mapped to genes | % Mapped to genes
 -- | -- | -- | -- | -- | -- | --
 Bin 1 | 1448458 | 311 | 0.02 | 87 | 724059 | 0.01
