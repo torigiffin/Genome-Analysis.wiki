@@ -1,7 +1,8 @@
 **Project Plan**
 
 **Aim:**
-Assemble genomes of becterioplankton using metagenomics and asses the metabolic activity of the data collected in *Metabolic roles of uncultivated bacterioplankton lineages in the Northern Gulf of Mexico “dead zone”* by Thrash et al. 
+"Dead Zones" or areas of ocean with seasonal to long-term low dissolved oxygen (DO) concentrations are becoming increasingly more frequent. This study focuses on one of the largest costal dead zones on the northern Gulf of Mexico. The low DO levels are due to eutrophication-enhanced bacterioplankton respiration as well as strong seasonal stratification. I am going to assemble genomes of becterioplankton collected from the northern Gulf of Mexico dead zone by Thrash et al. as described in *Metabolic roles of uncultivated bacterioplankton lineages in the Northern Gulf of Mexico “dead zone”*. 
+     
 
 **Workflow**
 
