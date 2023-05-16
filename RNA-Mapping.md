@@ -5,9 +5,12 @@ Program: BWA
 * What percentage of your reads map back to your contigs? Why do you think that is?
      * A very low percentage of reads mapped back to the bins, ~1% for each bin. I believe this is due to the nature of a metagenomics project 
 * What potential issues can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?
+     * There are several reasons why reads may not map properly. An incomplete or inaccurate reference genome can cause gaps or mismatches in the genome sequence, resulting in missed maps. Introns and non-coding regions can also cause mRNA to not properly map to genes. Both are naturally occurring in the genome but can sever genes into fragments, making mapping extremely difficult. This varies greatly in prokaryotic cells where there are no introns and nearly all of the genome contains genes, so non-coding regions are not a problem.
 * What percentage of reads map to genes?
+     * On average, less than 0.05% of reads mapped to genes.
 * How many reads do not map to genes? What does that mean? How does that
 relate to the type of sequencing data you are mapping?
+     * 
 * What do you interpret from your read coverage differences across the genome?
 * Do you see big differences between replicates?
 
@@ -15,7 +18,6 @@ relate to the type of sequencing data you are mapping?
 
 
 SRR4342137
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
 Bin | Total reads | Reads mapped | % Mapped | Reads mapped to genes | Reads not mapped to genes | % Mapped to genes
 -- | -- | -- | -- | -- | -- | --
