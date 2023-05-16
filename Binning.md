@@ -9,8 +9,9 @@ Program: Metabat
      * The Abundance distance probability and the tetranucleotide distance probability are then used to calculate a pairwise distance matrix which is then used to form bins. 
 * Check how many contigs you have in your metagenome assembly. And look at how many contigs are in your bins.
 
-|Bin 1 | 68 |
+|Bin|# of contigs|
 -- | --|
+|Bin 1 | 68 |
 |Bin 2 | 329|
 |Bin 3 | 111|
 |Bin 4 | 44|
