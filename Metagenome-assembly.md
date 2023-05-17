@@ -46,5 +46,6 @@ Program: QUAST
 
 <img width="354" alt="Screen Shot 2023-05-17 at 1 44 35 PM" src="https://github.com/torigiffin/Genome-Analysis/assets/128710633/03eb27b7-bce7-432a-a6e6-1bcd71cf635d">
 
+N50 is 1302 which would be considered low in a traditional genomics project, but because this assembly is of a metagenome the assembly is expected to be more fragmented. 
 
 
