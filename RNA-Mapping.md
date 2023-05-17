@@ -124,5 +124,7 @@ Bin 48 | 1448458 | 2284 | 0.16 | 700 | 723041 | 0.05
 Bin 49 | 1448460 | 9794 | 0.68 | 2769 | 719225 | 0.19
 
 
+Note: Bin 6 did not run through HTSeq, so I could not get the number of reads that mapped/did not map to genes. I am not positive as to why this happened, but I believe if I was apple to remap the bam file, reannoatate the bin, and run through HTSeq again I would get results as all other bins worked. Unfortunately, there was not enough time to rerun this analysis.
+
 
 
