@@ -71,5 +71,7 @@ Bin | tRNAs | rRNAs | CRISPRs | CDS | Hypothetical Proteins
 48 | 6 | 0 | 0 | 1454 | 555
 49 | 38 | 1 | 0 | 1894 | 869
 
+The number of CDS detected is encouraging. It would be beneficial to due further analysis into what types of genes were annotated and what their function is. 
+
 
 
