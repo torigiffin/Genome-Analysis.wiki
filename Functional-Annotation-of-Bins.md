@@ -2,8 +2,9 @@
 
 Program: Prokka
 * What types of features are detected by the software? Which ones are more reliable a priori?
-     * CDS, CRISPRs, rRNAs, and tRNAs are detected by Prokka. 
+     * CDS, CRISPRs, rRNAs, and tRNAs are detected by Prokka. CDS or Coding DNA Sequences are most reliable a priori because protein coding sequences are under strong selective pressure to retain functionality. Thus, I used CDS sequences to continue downstream processing in HTSeq. 
 * How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?
+     * The number of features detected in each bin are listed below. I detected a majority of CDS features with many 'hypothetical protein' features found as well. 
 * Why is it more difficult to do the functional annotation in eukaryotic genomes?
      * There are few genes in eukaryotic genomes compared to genome size so there are long sections in between genes. Also, there is the problem of introns, where genes can be interrupted in the middle of the sequence. 
 * How many genes are annotated as ‘hypothetical protein’? Why is that so? How
@@ -15,6 +16,7 @@ would you tackle that problem?
 softwares?
      * You can compare the results obtained from two different structural annotation softwares; however, there are likely to be differences. The reference genome used, annotation methods included, and algorithmic usage of such methods all effect annotation results. In addition to the parameters that could be changed within a given annotation software. If you are comparing the results from two softwares it is helpful to read the manuals of both to understand where differences stem from. 
 
+Prokka Results
 Bin | tRNAs | rRNAs | CRISPRs | CDS | Hypothetical Proteins
 -- | -- | -- | -- | -- | --
 1 | 2 | 0 | 0 | 237 | 94
