@@ -1,5 +1,7 @@
 **Binning**
 
+The assembled metagenome was put into bins with the intent that one bin contains one genome. Bins are calculated using contig coverage and tetranucleotide frequency to discern if contigs come from the same genome. 
+
 Program: Metabat
 
 **Questions**
