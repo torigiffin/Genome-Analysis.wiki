@@ -135,3 +135,4 @@ Program: CheckM
   32                 root (UID1)                 5656         56            24         56    0     0    0    0   0        0.00            0.00               0.00
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 ```
+49 bins were created. They have varying marker lineages signaling that each bin contains a distinct genome. Completeness varies between bins, but analysis can continue. 
