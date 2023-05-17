@@ -2,13 +2,13 @@
 
 Program: Prokka
 * What types of features are detected by the software? Which ones are more reliable a priori?
-     * CDS, CRISPRs, rRNAs, and tRNAs
+     * CDS, CRISPRs, rRNAs, and tRNAs are detected by Prokka. 
 * How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?
 * Why is it more difficult to do the functional annotation in eukaryotic genomes?
      * There are few genes in eukaryotic genomes compared to genome size so there are long sections in between genes. Also, there is the problem of introns, where genes can be interrupted in the middle of the sequence. 
 * How many genes are annotated as ‘hypothetical protein’? Why is that so? How
 would you tackle that problem?
-     * There are 
+     * There are many genes annotated as 'hypothetical proteins.' This is assigned to genes who have not been assigned to CDS, CRISPRs, rRNAs, or tRNAs. They are genes that appear to be proteins, but we do not yet know their functions. You could tackle this problem by 
 * How can you evaluate the quality of the obtained functional annotation?
      * The first place you should look is at the Prokka statistics. Although further analysis is required, you will have an immediate reference point to see if your annotation "looks" normal. You should then compare your annotation results to reference databases to see if the annotated sequences match current reference genomes and sequences. Further, you can compare the annotated sequences to those of known biology--do closely related species have the same or similar genes? This is more likely to be useful in our project as metagenomics often deals with novel genomes--there is often no reference to compare to. Gene Ontology can also be extremely helpful. Over or underrepresented functional categories in the annotated genes can be identified and used to help identify if you have a well annotated genome. 
 * How comparable are the results obtained from two different structural annotation
