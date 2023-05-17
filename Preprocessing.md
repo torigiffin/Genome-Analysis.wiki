@@ -59,4 +59,11 @@ Program: Trimmomatic
      * TRAILING: Cuts bases off the end of a read, if they are below a set threshold quality
      * SLIDINGWINDOW: Performs a sliding window approach; starts scanning at the 5' end of the sequence and clips the read once the average quality within the window falls below a set threshold
 
-<img width="888" alt="Screen Shot 2023-05-15 at 9 54 20 AM" src="https://github.com/torigiffin/Genome-Analysis/assets/128710633/285df23a-e0d3-4e97-a54e-dff9637f3459">
+**Results**
+
+<img width="600" alt="Screen Shot 2023-05-17 at 1 21 23 PM" src="https://github.com/torigiffin/Genome-Analysis/assets/128710633/42f281e7-3556-4166-a361-6ff27dfcc707"><img width="600" alt="Screen Shot 2023-05-17 at 1 23 09 PM" src="https://github.com/torigiffin/Genome-Analysis/assets/128710633/541c3b4d-862e-4dfa-aecf-ce0a2f8aac09">
+
+SRR4342137 forward RNA fastqc results before and after trimming. RNA all looks good to continue analysis with
+
+<img width="600" alt="Screen Shot 2023-05-15 at 9 54 20 AM" src="https://github.com/torigiffin/Genome-Analysis/assets/128710633/285df23a-e0d3-4e97-a54e-dff9637f3459">
+Error seen in reverse paired SRR4342139 RNA fastqc results
