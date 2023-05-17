@@ -1,14 +1,18 @@
 **Binning**
 
-**Binning**
-
 Program: Metabat
+
+**Questions**
 * Metabat uses information about the contig coverage and tetranucleotide frequency to classify contigs into bins. What are they? Why are they suitable features to use?
      * A tetranucleotide is a sequence of 4 nucleotides. There are 256 possible tetranucleotides (eg. AAAA, AAAC). Tetranucleotide frequency is scanning a sequence on both strands and counting how many times each tetranucleotide appears. Individual genomes have been found to have unique patterns of tetra-nucleotide frequency, so metabat uses a tetranucleotide frequency distance probability to compare each contig pair and discern if it is from the same organism or not. 
      * Contigs from the same genome are expected to have similar sequence coverage; however, sequencing techniques can affect contig coverage. Thus, Metabat calculates the abundance distance which is defined as the non-shared area of two normal distributions with given coverage mean and variance. In addition, the more contigs involved, the more weight is put on abundance distance compared to tetranucleotide frequency when creating bins. 
      * The Abundance distance probability and the tetranucleotide distance probability are then used to calculate a pairwise distance matrix which is then used to form bins. 
 * Check how many contigs you have in your metagenome assembly. And look at how many contigs are in your bins.
+     * Results can be seen below
+* Do the numbers add up? Is this expected? What does it mean?
+     * The numbers do not add up. The number of contigs inside the bins is far smaller than the number of contigs in the metagenome assembly. This is due to several reasons. Extremely short contigs will not be assigned to bins. In my analysis anything less than 1,500bp was not binned. 31,783 contigs were longer than 1,500bp. This greatly reduces the number of contigs that can be used. Then, only ~1/3 of the long contigs were found to be similar/different enough to create bins. 
 
+**Binning Results**
 |Bin|# of contigs|
 -- | --|
 |Bin 1 | 68 |
@@ -61,8 +65,6 @@ Program: Metabat
 |Bin 48 | 337|
 |Bin 49 | 398|
 |Total | 9330 |
-* Do the numbers add up? Is this expected? What does it mean?
-     * The numbers do not add up. The number of contigs inside the bins is far smaller than the number of contigs in the metagenome assembly. This is due to several reasons. Extremely short contigs will not be assigned to bins. In my analysis anything less than 1,500bp was not binned. 31,783 contigs were longer than 1,500bp. This greatly reduces the number of contigs that can be used. Then, only ~1/3 of the long contigs were found to be similar/different enough to create bins. 
 
 **Binning Evaluation**
 
@@ -78,7 +80,7 @@ Program: CheckM
 * Is it useful to have a rough ID of your assembled genome? Why?
      * It is useful because you have an idea of the organisms that make up your metagenome. 
 
-CheckM Results
+**CheckM Results**
 ```
   Bin Id            Marker lineage            # genomes   # markers   # marker sets    0     1     2    3    4   5+   Completeness   Contamination   Strain heterogeneity
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
