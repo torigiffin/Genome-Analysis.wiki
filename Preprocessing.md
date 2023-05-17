@@ -66,4 +66,5 @@ Program: Trimmomatic
 SRR4342137 forward RNA fastqc results before and after trimming. RNA all looks good to continue analysis with
 
 <img width="500" alt="Screen Shot 2023-05-15 at 9 54 20 AM" src="https://github.com/torigiffin/Genome-Analysis/assets/128710633/285df23a-e0d3-4e97-a54e-dff9637f3459">
+
 Error seen in reverse paired SRR4342139 RNA fastqc results
