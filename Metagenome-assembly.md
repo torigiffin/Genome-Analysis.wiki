@@ -39,3 +39,12 @@ Program: QUAST
      * Metagenomes are created from many genomes collected in a single environment sample. It is not entirely surprising if few contigs map back to the reference genome because it could be your metagenome has different individual genomes than the reference genome. In this case only the contigs in both the reference and your metagenome would map. 
 * Does that mean your assembly is bad? Why?
      * This does not necessarily mean your assembly is bad because your metagenome could actually be different than the reference rather than there being an assembly or sequencing error. 
+
+**Results**
+
+<img width="354" alt="Screen Shot 2023-05-17 at 1 44 16 PM" src="https://github.com/torigiffin/Genome-Analysis/assets/128710633/5b45fd7c-bb3b-4805-99a3-c1d7e65b6a7f">
+
+<img width="354" alt="Screen Shot 2023-05-17 at 1 44 35 PM" src="https://github.com/torigiffin/Genome-Analysis/assets/128710633/03eb27b7-bce7-432a-a6e6-1bcd71cf635d">
+
+
+
