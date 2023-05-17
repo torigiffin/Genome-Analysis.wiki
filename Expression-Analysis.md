@@ -12,4 +12,4 @@ Program: HTSeq
 
 Distribution of counts on log scale
 <img width="1512" alt="Screen Shot 2023-05-17 at 9 30 10 AM" src="https://github.com/torigiffin/Genome-Analysis/assets/128710633/43d4b1dd-6792-464d-a453-f8ace7ccc04b">
-There is varying expression of different genes in each bin. Would be helpful to identify the gene groups to see if bacteria are aerobic or in aerobic and what metabolic pathways are present
+There is varying expression of different genes in each bin, indicating the bins contain different genomes. It would be helpful to do future analyses to identify the gene groups to see if bacteria are aerobic or in aerobic and what metabolic pathways are present
