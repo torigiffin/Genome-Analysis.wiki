@@ -13,4 +13,6 @@ kSGB_7852:Species:k__Bacteria\|p__Firmicutes\|c__Bacilli\|o__Bacillales\|f__Stap
 uSGB_47524:Family:k__Bacteria\|p__Proteobacteria\|c__Alphaproteobacteria\|o__Rhodobacterales\|f__Rhodobacteraceae\|g__GGB40334\|s__GGB40334_SGB47524\|t__SGB47524:1.0 uSGB_8608:Family:k__Bacteria\|p__Candidatus_Melainabacteria\|c__Candidatus_Melainabacteria_unclassified\|o__Candidatus_Gastranaerophilales\|f__Candidatus_Gastranaerophilales_unclassified\|g__GGB5988\|s__GGB5988_SGB8608\|t__SGB8608:1.0
 
 * How could you improve them?
+     * All of the suggested species are within 1% mash distance suggesting they are relatively good guesses, and the true species is closely related. However, all bins received the same taxonomic ID's. You could improve this by running the analysis again with an updated database or with another taxomic identification software. 
 * What are the implications of erroneous IDs to the analyses?
+     * Any erroneous IDs assigned to the genomes would effect downstream analysis. 
