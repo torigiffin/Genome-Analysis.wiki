@@ -1,5 +1,7 @@
 **Basic phylogenetic placement of bins (Taxonomic ID)**
 
+The annotated bins are run against a database to identify their most likely taxonomic ID. A tree is also created to visualize and understand relations within the metagenome. 
+
 Program: PhyloPhlan
 
 **Questions**
