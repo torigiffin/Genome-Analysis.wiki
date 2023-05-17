@@ -1,6 +1,10 @@
 **RNA Mapping**
 
+RNA reads are mapped to the created bins. 
+
 Program: BWA
+
+**Questions**
 
 * What percentage of your reads map back to your contigs? Why do you think that is?
      * A very low percentage of reads mapped back to the bins, ~1% for each bin. I believe this is due to the nature of a metagenomics project where there are many different types of bacteria present. Any given RNA sequence is probably not from the genome/bin it is trying to map to, so the numbers are likely to be much lower than in a traditional single-genome project.
