@@ -59,4 +59,6 @@ Bin | SRR4342129 | SRR4342133
 48 |   |  
 49 |   |  
 
+Some bins seem to be more abundant than others. For example, bin 8 is clearly highly abundant. It seems that more reads map to bins from the SRR4342133 DNA samples. It would be interesting to look at what could cause this. One possible explanation is that more known species were in this sample.
+
 Note: Many of the files failed to produce idxstat files from which I could produce contig alignment counts. I piped the bam file directly to the idxstat analysis to save space, so unfortunately I could not rerun the idxstat analysis without rerunning bwa. Due to time constraints and processing times I was unable to rerun failed files. 
