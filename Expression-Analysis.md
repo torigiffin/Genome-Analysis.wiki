@@ -1,7 +1,10 @@
 **Expression Analysis of Bins**
 
+The number of annotated genes which mapped to bins during RNA mapping are counted. The counts are specified per gene, so you can extrapolate which specific genes are highly expressed. 
+
 Program: HTSeq
 
+**Questions**
 * What is the distribution of the counts per gene? Are most genes expressed? How many counts would indicate that a gene is expressed?
      * The distribution of the counts are displayed below. In any given bin, most genes are not expressed. The number of counts that indicates a gene is expressed varies between projects, between ~1-10 counts is usually used to indicate expression. For this analysis I would say 1 or 2 counts indicate expression.
 * In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data only from the read counts?
