@@ -1,5 +1,7 @@
 **Functional Annotation of Bins**
 
+The created bins are run against a database to annotate any known genes. 'Hypothetical genes' are also annotated.
+
 Program: Prokka
 
 **Questions**
