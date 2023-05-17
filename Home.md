@@ -6,7 +6,7 @@
 
 **Workflow**
 
-![HI](https://github.com/torigiffin/Genome-Analysis/assets/128710633/0305e4d2-a516-4717-b046-f812861fdf82)
+![HI](https://github.com/torigiffin/Genome-Analysis/assets/128710633/a7e8a505-2349-42b0-a45c-fde85e48068d)
 
 
 | Analysis | Program | Output | Expected Run Time | Expected Deadline | Completed
