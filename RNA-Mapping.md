@@ -13,7 +13,6 @@ relate to the type of sequencing data you are mapping?
      * Many more genes did not map to genes than those that did. Because we are working with metagenomics, reads that do not map could be from a novel genome that was not present in high enough quantities to create a genome/bin.
 * What do you interpret from your read coverage differences across the genome?
      * Some bins have much higher read coverage than others. You can interpret higher read coverage to mean that certain bins are more abundant than others. Also, the regions were genes are mapped could indicate that certain metabolic pathways are more apparent than in other bins. This analysis would have to include HTSeq and Prokka results to see which genes and their respective pathways are more apparent in each bin. You could also look to see if there is differential gene expression, where certain genes are highly or lowly expressed. However, there does not seem to be enough reads mapped to do differential expression analysis on this data. 
-* Do you see big differences between replicates?
 
 **Results**
 
